@@ -1088,7 +1088,7 @@
 
 ## kotlin 
 
-- [jksalcedo/librefind](https://github.com/jksalcedo/librefind) - Discover and replace proprietary apps with FOSS alternatives
+- [librefind/librefind](https://github.com/librefind/librefind) - Discover and replace proprietary apps with FOSS alternatives
 - [Ivy-Apps/ivy-wallet](https://github.com/Ivy-Apps/ivy-wallet) - Ivy Wallet is an open-source money manager app for Android, no longer maintained. You can fork the code or download the final version from Google Play.
 - [JunkFood02/Seal](https://github.com/JunkFood02/Seal) - 🦭 Video/Audio Downloader for Android, based on yt-dlp
 - [accrescent/accrescent](https://github.com/accrescent/accrescent) - A novel Android app store focused on security, privacy, and usability
@@ -1376,7 +1376,7 @@
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 - [mnfst/llm-gateway](https://github.com/mnfst/llm-gateway) - Open Source LLM Gateway 🦚
-- [jksalcedo/librefind](https://github.com/jksalcedo/librefind) - Discover and replace proprietary apps with FOSS alternatives
+- [librefind/librefind](https://github.com/librefind/librefind) - Discover and replace proprietary apps with FOSS alternatives
 - [offa/android-foss](https://github.com/offa/android-foss) - A list of Free and Open Source Software (FOSS) for Android – saving Freedom and Privacy.
 - [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat
 - [n4ze3m/page-assist](https://github.com/n4ze3m/page-assist) - Use your locally running AI models to assist you in your web browsing
@@ -1410,6 +1410,7 @@
 
 ## others 
 
+- [shamsbd71/bd-etax-assistant](https://github.com/shamsbd71/bd-etax-assistant) - Bangladesh personal income tax helper: AI skill, offline tax & wealth-statement checker, and NBR e-return draft autofill (AY 2026-27)
 - [nomandhoni-cs/app-polish](https://github.com/nomandhoni-cs/app-polish) - Agent skill for auditing, fixing, and release-testing web and mobile app UX
 - [nomandhoni-cs/app-retention](https://github.com/nomandhoni-cs/app-retention) - Agent skill for app retention strategy, activation, return loops, and experiments
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
