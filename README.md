@@ -358,7 +358,7 @@
 - [postman-open-technologies/gsoc-2023](https://github.com/postman-open-technologies/gsoc-2023) - Postman Open Technologies' repo for Open Source contributions during Google Summer of Code 2023
 - [nrnb/GoogleSummerOfCode](https://github.com/nrnb/GoogleSummerOfCode) - Main documentation site for NRNB GSoC project ideas and resources
 - [camicroscope/GSOC](https://github.com/camicroscope/GSOC) - Self-Contained Project Ideas from caMicroscope (Ideal for GSoC or small grants)
-- [neutralinojs/gsoc2026](https://github.com/neutralinojs/gsoc2026) - Google Summer of Code 2026 guide - Neutralinojs
+- [neutralinojs/gsoc2027](https://github.com/neutralinojs/gsoc2027) - Google Summer of Code 2027 guide - Neutralinojs
 - [imranpollob/used-software](https://github.com/imranpollob/used-software) - Software I use for development or general purpose
 - [skills/introduction-to-github](https://github.com/skills/introduction-to-github) - Get started using GitHub in less than an hour.
 - [smartcontractkit/full-blockchain-solidity-course-js](https://github.com/smartcontractkit/full-blockchain-solidity-course-js) - Learn Blockchain, Solidity, and Full Stack Web3 Development with Javascript
@@ -528,6 +528,7 @@
 
 ## TypeScript 
 
+- [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) - Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.
 - [atharvamhaske/viral-hook-launch](https://github.com/atharvamhaske/viral-hook-launch) - Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fonts and screenshots. See films made with it at viralhooklaunch.lol
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha
 - [YusufCeng1z/ding](https://github.com/YusufCeng1z/ding) - Toasts with real spring physics. One toast that morphs in place. No dependencies. React, Svelte, Vue and plain DOM.
